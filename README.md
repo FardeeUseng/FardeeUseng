@@ -183,11 +183,11 @@ An all-in-one flood response platform, from preparation and SOS requests to reco
 </p>
 
 <!-- BLOG-POST-LIST:START -->
+- 📌 [Web Worker คืออะไร แก้ปัญหาหน้าเว็บค้างด้วย JavaScript และ React](https://medium.com/@fardee.useng/web-worker-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-javascript-%E0%B9%81%E0%B8%A5%E0%B8%B0-react-556dacb841df?source=rss-1e8648f22efd------2)
 - 📌 [Optimistic Update ใน React](https://medium.com/@fardee.useng/optimistic-update-%E0%B9%83%E0%B8%99-react-3f52a49a155b?source=rss-1e8648f22efd------2)
 - 📌 [Race Condition ใน React คืออะไร พร้อมวิธีแก้ไข](https://medium.com/@fardee.useng/race-condition-%E0%B9%83%E0%B8%99-react-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82-2a1ba40fbdd8?source=rss-1e8648f22efd------2)
 - 📌 [React Portal คืออะไร ทำความเข้าใจ createPortal แบบง่ายๆ](https://medium.com/@fardee.useng/react-portal-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%88-createportal-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%86-3b659c005882?source=rss-1e8648f22efd------2)
-- 📌 [Debounce กับ Throttle ต่างกันยังไง](https://medium.com/@fardee.useng/debounce-%E0%B8%81%E0%B8%B1%E0%B8%9A-throttle-%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%87-5bc5c0aff618?source=rss-1e8648f22efd------2)
-- 📌 [มาทำความรู้จักกับ React Virtuoso](https://medium.com/@fardee.useng/%E0%B8%A1%E0%B8%B2%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B1%E0%B8%9A-react-virtuoso-b4efa794aa6b?source=rss-1e8648f22efd------2)<!-- BLOG-POST-LIST:END -->
+- 📌 [Debounce กับ Throttle ต่างกันยังไง](https://medium.com/@fardee.useng/debounce-%E0%B8%81%E0%B8%B1%E0%B8%9A-throttle-%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%87-5bc5c0aff618?source=rss-1e8648f22efd------2)<!-- BLOG-POST-LIST:END -->
 
 ## 🙏 References & Credits
 
