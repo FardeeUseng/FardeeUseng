@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="292" height="90" viewBox="0 0 292 90" fill="none" role="img" aria-label="ทำไมไม่ควรเก็บ Secret Key ใน Frontend และไฟล์ .env">
+  <defs>
+    <clipPath id="b1c"><rect x="1" y="1" width="290" height="88" rx="11" /></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'SF Pro Display', 'Noto Sans Thai', 'Thonburi', 'Sukhumvit Set', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif; }
+  </style>
+  <g clip-path="url(#b1c)">
+    <rect x="1" y="1" width="290" height="88" fill="#111622" />
+    <rect x="16" y="1" width="44" height="2.4" rx="1.2" fill="#38BDF8" />
+    <text x="16" y="34" class="sans" font-size="11.6" font-weight="700" fill="#F1F5F9">ทำไมไม่ควรเก็บ Secret Key ใน Frontend</text>
+    <text x="16" y="51" class="sans" font-size="11.6" font-weight="700" fill="#F1F5F9">และไฟล์ .env</text>
+    <text x="16" y="73" class="sans" font-size="9.6" font-weight="500" fill="#94A3B8">Security · Frontend</text>
+    <text x="276" y="73" text-anchor="end" class="sans" font-size="10.5" font-weight="700" fill="#38BDF8">↗</text>
+  </g>
+  <rect x="1" y="1" width="290" height="88" rx="11" fill="none" stroke="#263042" stroke-width="1.2" />
+</svg>

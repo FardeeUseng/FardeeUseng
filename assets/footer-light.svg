@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" fill="none" role="img" aria-label="Crafting the web with passion and curiosity">
+  <defs>
+    <linearGradient id="fl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="30%" stop-color="#0284C7" stop-opacity="0.6" />
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.65" />
+      <stop offset="80%" stop-color="#10B981" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fw" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.14" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif; }
+    .wf { animation: wfm 10s ease-in-out infinite; }
+    @keyframes wfm { 0%,100%{transform:translateX(0);} 50%{transform:translateX(-20px);} }
+    @media (prefers-reduced-motion: reduce) { .wf { animation: none; } }
+  </style>
+  <line x1="20" y1="8" x2="880" y2="8" stroke="url(#fl)" stroke-width="1.2" />
+  <g class="wf">
+    <path d="M-40 44 C 140 20, 320 56, 520 34 C 700 14, 820 48, 960 28 L 960 62 L -40 62 Z" fill="url(#fw)" />
+  </g>
+  <text x="450" y="38" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#475569">⚡ Crafting the web with passion &amp; curiosity</text>
+</svg>

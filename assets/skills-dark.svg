@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" fill="none" role="img" aria-label="My Skills and Technologies — 4-category grid">
+  <defs>
+    <linearGradient id="top-g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.6" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Card 1: Languages & Core -->
+  <g transform="translate(0, 2)">
+    <rect x="1" y="1" width="214" height="126" rx="12" fill="#111622" stroke="#263042" stroke-width="1.2" />
+    <rect x="16" y="1" width="60" height="2" rx="1" fill="#FBBF24" />
+    <text x="16" y="28" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Languages &amp; Core</text>
+    <g class="sans" font-size="10.8" font-weight="600">
+      <rect x="16" y="42" width="70" height="24" rx="5" fill="#1E1A0F" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1" />
+      <text x="51" y="58" text-anchor="middle" fill="#FCD34D">JavaScript</text>
+
+      <rect x="92" y="42" width="70" height="24" rx="5" fill="#0F1C2E" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1" />
+      <text x="127" y="58" text-anchor="middle" fill="#93C5FD">TypeScript</text>
+
+      <rect x="16" y="72" width="54" height="24" rx="5" fill="#271412" stroke="#F97316" stroke-opacity="0.55" stroke-width="1" />
+      <text x="43" y="88" text-anchor="middle" fill="#FDBA74">HTML5</text>
+
+      <rect x="76" y="72" width="50" height="24" rx="5" fill="#0E1D2E" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1" />
+      <text x="101" y="88" text-anchor="middle" fill="#7DD3FC">CSS3</text>
+
+      <rect x="132" y="72" width="50" height="24" rx="5" fill="#261321" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1" />
+      <text x="157" y="88" text-anchor="middle" fill="#F9A8D4">SCSS</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Frameworks & State -->
+  <g transform="translate(228, 2)">
+    <rect x="1" y="1" width="214" height="126" rx="12" fill="#111622" stroke="#263042" stroke-width="1.2" />
+    <rect x="16" y="1" width="60" height="2" rx="1" fill="#38BDF8" />
+    <text x="16" y="28" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Frameworks &amp; State</text>
+    <g class="sans" font-size="10.8" font-weight="600">
+      <rect x="16" y="42" width="48" height="24" rx="5" fill="#0B2230" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1" />
+      <text x="40" y="58" text-anchor="middle" fill="#67E8F9">React</text>
+
+      <rect x="70" y="42" width="56" height="24" rx="5" fill="#1B2230" stroke="#94A3B8" stroke-opacity="0.5" stroke-width="1" />
+      <text x="98" y="58" text-anchor="middle" fill="#E2E8F0">Next.js</text>
+
+      <rect x="132" y="42" width="68" height="24" rx="5" fill="#1E1630" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1" />
+      <text x="166" y="58" text-anchor="middle" fill="#D8B4FE">Redux TK</text>
+
+      <rect x="16" y="72" width="58" height="24" rx="5" fill="#1B1932" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+      <text x="45" y="88" text-anchor="middle" fill="#C7D2FE">Zustand</text>
+
+      <rect x="80" y="72" width="46" height="24" rx="5" fill="#211730" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1" />
+      <text x="103" y="88" text-anchor="middle" fill="#E9D5FF">Jotai</text>
+
+      <rect x="16" y="100" width="96" height="20" rx="5" fill="#2A151B" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1" />
+      <text x="64" y="114" text-anchor="middle" font-size="10.2" fill="#FDA4AF">TanStack Query</text>
+
+      <rect x="118" y="100" width="68" height="20" rx="5" fill="#13222E" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1" />
+      <text x="152" y="114" text-anchor="middle" font-size="10.2" fill="#BAE6FD">Socket.IO</text>
+    </g>
+  </g>
+
+  <!-- Card 3: UI, Styling & Forms -->
+  <g transform="translate(456, 2)">
+    <rect x="1" y="1" width="214" height="126" rx="12" fill="#111622" stroke="#263042" stroke-width="1.2" />
+    <rect x="16" y="1" width="60" height="2" rx="1" fill="#C084FC" />
+    <text x="16" y="28" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">UI, Styling &amp; Forms</text>
+    <g class="sans" font-size="10.8" font-weight="600">
+      <rect x="16" y="42" width="84" height="24" rx="5" fill="#0B222D" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1" />
+      <text x="58" y="58" text-anchor="middle" fill="#67E8F9">Tailwind CSS</text>
+
+      <rect x="106" y="42" width="76" height="24" rx="5" fill="#0F1F36" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1" />
+      <text x="144" y="58" text-anchor="middle" fill="#93C5FD">Material UI</text>
+
+      <rect x="16" y="72" width="72" height="24" rx="5" fill="#0E1E38" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1" />
+      <text x="52" y="88" text-anchor="middle" fill="#93C5FD">Ant Design</text>
+
+      <rect x="94" y="72" width="104" height="24" rx="5" fill="#2A1424" stroke="#F472B6" stroke-opacity="0.55" stroke-width="1" />
+      <text x="146" y="88" text-anchor="middle" font-size="10.2" fill="#FBCFE8">React Hook Form</text>
+
+      <rect x="16" y="100" width="44" height="20" rx="5" fill="#121E36" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1" />
+      <text x="38" y="114" text-anchor="middle" font-size="10.2" fill="#A5B4FC">Zod</text>
+
+      <rect x="66" y="100" width="44" height="20" rx="5" fill="#0D2624" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1" />
+      <text x="88" y="114" text-anchor="middle" font-size="10.2" fill="#5EEAD4">Yup</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Tools & Ecosystem -->
+  <g transform="translate(684, 2)">
+    <rect x="1" y="1" width="214" height="126" rx="12" fill="#111622" stroke="#263042" stroke-width="1.2" />
+    <rect x="16" y="1" width="60" height="2" rx="1" fill="#34D399" />
+    <text x="16" y="28" class="sans" font-size="13" font-weight="700" fill="#F1F5F9">Tools &amp; Ecosystem</text>
+    <g class="sans" font-size="10.8" font-weight="600">
+      <rect x="16" y="42" width="42" height="24" rx="5" fill="#291512" stroke="#F97316" stroke-opacity="0.55" stroke-width="1" />
+      <text x="37" y="58" text-anchor="middle" fill="#FDBA74">Git</text>
+
+      <rect x="64" y="42" width="58" height="24" rx="5" fill="#0D2036" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1" />
+      <text x="93" y="58" text-anchor="middle" fill="#7DD3FC">Docker</text>
+
+      <rect x="128" y="42" width="54" height="24" rx="5" fill="#26141A" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1" />
+      <text x="155" y="58" text-anchor="middle" fill="#FDA4AF">Figma</text>
+
+      <rect x="16" y="72" width="66" height="24" rx="5" fill="#291810" stroke="#FB923C" stroke-opacity="0.55" stroke-width="1" />
+      <text x="49" y="88" text-anchor="middle" fill="#FDBA74">Postman</text>
+
+      <rect x="88" y="72" width="46" height="24" rx="5" fill="#0F1C36" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1" />
+      <text x="111" y="88" text-anchor="middle" fill="#93C5FD">Jira</text>
+
+      <rect x="140" y="72" width="54" height="24" rx="5" fill="#0D1E34" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
+      <text x="167" y="88" text-anchor="middle" fill="#7DD3FC">Trello</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # every 12 hours
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/stats-*.svg"
+      - "assets/langs-*.svg"
+      - "assets/blog-*.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    name: Update live GitHub stats, languages & Medium cards
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats, languages & Medium blog SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/update_profile.py
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-*.svg assets/langs-*.svg assets/blog-*.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update live profile cards [skip ci]"
+            git push
+          else
+            echo "No changes to commit."
+          fi
