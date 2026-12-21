@@ -17,22 +17,22 @@
 
     <!-- Donut Chart -->
     <circle cx="74" cy="102" r="38" fill="none" stroke="#E2E8F0" stroke-width="15" />
-    <circle cx="74" cy="102" r="38" fill="none" stroke="#3178c6" stroke-width="15" stroke-dasharray="128.93 109.83" stroke-dashoffset="-0.00" transform="rotate(-90 74 102)" />
-    <circle cx="74" cy="102" r="38" fill="none" stroke="#e34c26" stroke-width="15" stroke-dasharray="93.12 145.64" stroke-dashoffset="-128.93" transform="rotate(-90 74 102)" />
-    <circle cx="74" cy="102" r="38" fill="none" stroke="#f1e05a" stroke-width="15" stroke-dasharray="11.94 226.82" stroke-dashoffset="-222.05" transform="rotate(-90 74 102)" />
+    <circle cx="74" cy="102" r="38" fill="none" stroke="#3178c6" stroke-width="15" stroke-dasharray="140.87 97.89" stroke-dashoffset="-0.00" transform="rotate(-90 74 102)" />
+    <circle cx="74" cy="102" r="38" fill="none" stroke="#e34c26" stroke-width="15" stroke-dasharray="83.57 155.19" stroke-dashoffset="-140.87" transform="rotate(-90 74 102)" />
+    <circle cx="74" cy="102" r="38" fill="none" stroke="#f1e05a" stroke-width="15" stroke-dasharray="9.55 229.21" stroke-dashoffset="-224.44" transform="rotate(-90 74 102)" />
     <circle cx="74" cy="102" r="38" fill="none" stroke="#663399" stroke-width="15" stroke-dasharray="4.78 233.99" stroke-dashoffset="-233.99" transform="rotate(-90 74 102)" />
     <text x="74" y="106" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#94A3B8">CODE</text>
 
     <!-- Legend -->
     <circle cx="144" cy="58" r="4.2" fill="#3178c6" />
     <text x="155" y="62" class="sans" font-size="11" fill="#334155">TypeScript</text>
-    <text x="326" y="62" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">54%</text>
+    <text x="326" y="62" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">59%</text>
     <circle cx="144" cy="80" r="4.2" fill="#e34c26" />
     <text x="155" y="84" class="sans" font-size="11" fill="#334155">HTML</text>
-    <text x="326" y="84" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">39%</text>
+    <text x="326" y="84" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">35%</text>
     <circle cx="144" cy="102" r="4.2" fill="#f1e05a" />
     <text x="155" y="106" class="sans" font-size="11" fill="#334155">JavaScript</text>
-    <text x="326" y="106" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">5%</text>
+    <text x="326" y="106" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">4%</text>
     <circle cx="144" cy="124" r="4.2" fill="#663399" />
     <text x="155" y="128" class="sans" font-size="11" fill="#334155">CSS</text>
     <text x="326" y="128" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0F172A">2%</text>
