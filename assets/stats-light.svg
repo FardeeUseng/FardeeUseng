@@ -25,7 +25,7 @@
     <line x1="20" y1="164" x2="520" y2="164" stroke="#F1F5F9" stroke-width="1" />
 
     <text x="20" y="28" class="sans" font-size="13.5" font-weight="700" fill="#0F172A">GitHub Stats &amp; Activity</text>
-    <text x="520" y="28" text-anchor="end" class="mono" font-size="9.5" fill="#94A3B8">Updated Dec 2026</text>
+    <text x="520" y="28" text-anchor="end" class="mono" font-size="9.5" fill="#94A3B8">Updated Jan 2027</text>
 
     <!-- KPI Row -->
     <g transform="translate(20, 44)">
